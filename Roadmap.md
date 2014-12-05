@@ -6,3 +6,4 @@
   - GHHI Wiki
   - Ticket to Ride
 - Leadership team photos in place
+- Do-gooders listed on members page
